@@ -5,11 +5,12 @@ third_party {
     type: HOMEPAGE
     value: "https://pypi.org/project/ipaddress/"
   }
-  url {
-    type: GIT
-    value: "https://github.com/phihag/ipaddress"
+  identifier {
+    type: "Git"
+    value: "https://github.com/phihag/ipaddress.git"
+    version: "d8aef06cc3ca8a6fd8570cda665b2bb879a29390"
+    closest_version: "v1.0.23"
   }
-  version: "v1.0.23"
   license_type: NOTICE
   last_upgrade_date {
     year: 2019
